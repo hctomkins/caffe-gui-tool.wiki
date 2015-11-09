@@ -4,7 +4,7 @@ Head to [[blender|http://blender.org]] and grab the appropriate version for your
 
 ## 1. Clone CGT
 Grab the git clone url, and clone caffe-gui tool Into a folder that has the structure below where xyz is an arbitrary directory:
-xyz --> Addons (Clone into this folder to create:) --> Caffe-gui-tool
+xyz --> Addons (Clone into this folder to create:) --> caffe-gui-tool
 ## 2. Set blender scripts path
 * Open blender, hit file --> user preferences
 ![UPs](https://dl.dropboxusercontent.com/u/10860244/CGT/Selection_021.png)
