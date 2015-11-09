@@ -1,5 +1,4 @@
-# CGT Advanced Installation
-This will allow you to constantly have an updated version of CGT. Do this if you like CGT.
+#Installation
 
 Head to [[blender|http://blender.org]] and grab the appropriate version for your OS if you don't already have it.
 
