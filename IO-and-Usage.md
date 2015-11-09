@@ -33,7 +33,7 @@ The newly loaded prototxt node tree will appear under a tree named 'Loaded'. If 
 
 ## Load experiment menu
 Again pretty self explanatory, put the path to a .cexp file from a few experiments ago in here, and it will plot the experiments train/test error in the graph editor, along with loading the network into the node editor with the name you specify.
-**Note** If an error is thrown on clicking the load .cexp button, you may need to toggle and untoggle both the Load node tree button and the Load loss graphs button.
+__**Note** If an error is thrown on clicking the load .cexp button, you may need to toggle and untoggle both the Load node tree button and the Load loss graphs button.__
 
 # Graph editor
 In the right hand panel of the graph editor, the comment entered for the currently trained network will be displayed. There is also a handy button to load the node tree that produced that particular loss curve into the node editor. This will reproduce a new node tree, identical to that which produced the curve, irrelevant of whether that tree has since been edited.
