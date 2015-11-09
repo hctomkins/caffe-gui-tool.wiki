@@ -1,7 +1,7 @@
 # Welcome to the caffe-gui-tool wiki!
 Since the last few commits I have added a host of new features; enough to demand some proper documentation. Below should be all the resources you need (with video links) to get started with CGT.
 If you have not used CGT before, you should follow the order below:
-* [[Simple Installation|Installation]]
+* [[One-off Installation|Installation]] / [[Easily update-able Installation|Advanced Installation]]
 * [[Setup|Setup]]
 * [[Getting started|Getting started]]
 * [[Usage|IO and Usage]]
