@@ -27,7 +27,7 @@ Make sure you hit this button if you want to stop the network training - don't j
 ## Load prototxt menu
 This is pretty self explanatory. Fill in the path to the train/test prototxt, and the solver prototxt. If you want the data dimensions to be automatically loaded, fill in the path deploy prototxt too. The deploy path is optional. If not, just dial the dimensions into the data node manually, and dimensions will be automatically calculated for all the layers, layer-wise, from there. 
 
-***Note** While the node tree selector says that the 'Loaded' tree is being displayed, it is not. You must still Manually select 'Loaded' from the trees for it to appear, despite the word loaded appearing in the tree name box.*
+*A **Note** While the node tree selector says that the 'Loaded' tree is being displayed, it is not. You must still Manually select 'Loaded' from the trees for it to appear, despite the word loaded appearing in the tree name box.*
 
 The newly loaded prototxt node tree will appear under a tree named 'Loaded'. If you load a new tree in, any old tree named 'Loaded' will be renamed 'Loaded.00x'.
 
