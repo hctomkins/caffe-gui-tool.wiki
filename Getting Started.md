@@ -18,4 +18,4 @@ Firstly, make sure you are on the correct node type(Left hand arrow), Then hit t
 * Data nodes have an include_in parameter - Keep this at BOTH unless you want to get wacky. You can have both a train path and a test path in a single node if you use BOTH.
 * A lot of Nodes have an 'Extra Parameters' checkbox. This allows you to change the learning rate and decay multipliers for the weights and biases. Generally speaking you only need this for Convolutional and Fully connected nodes. Its set to a pretty standard value by default.
 
-When you have drawn your network, and want to make it into a protoxt hit spacebar and start typing 'Create protoxt only'. Click create prototxt only. For more info on usage, plotting, and integration see [[IO and Integration|IO and Integration]]
+When you have drawn your network, and want to make it into a protoxt hit spacebar and start typing 'Create protoxt only'. Click create prototxt only. For more info on usage, plotting, and integration see [[IO and Usage|IO and Usage]]
