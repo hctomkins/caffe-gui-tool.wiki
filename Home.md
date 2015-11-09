@@ -2,9 +2,13 @@
 Since the last few commits I have added a host of new features; enough to demand some proper documentation. Below should be all the resources you need (with video links) to get started with CGT.
 If you have not used CGT before, you should follow the order below:
 [[Installation|Installation]]
+
 [[Setup|Setup]]
+
 [[Getting started|Getting started]]
+
 [[Usage|IO and Usage]]
+
 
 ## Installation and Setup
 **The [["One-Off" Installation Page|Installation]] then [[Setup Tutorial|Setup]] could come in handy.**
