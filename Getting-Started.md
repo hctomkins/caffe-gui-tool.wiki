@@ -5,7 +5,7 @@ The first thing to do is to save a new blender file that contains your network-t
 
 **Creating a network**
 Firstly, make sure you are on the correct node type(Left hand arrow), Then hit the New button. You can rename the node tree this creates if you wish by clicking on its name. **Make sure you click the 'F' toggle** don't ask, but do it! Otherwise you may lose your network next time you open the .blend file.
-![Treeinfo](https://dl.dropboxusercontent.com/u/10860244/CGT/Selection_028.png)
+![Treeinfo](https://image.ibb.co/eQPgEF/Selection_028.png)
 
 **Essentials**
 * It's a good idea to run blender from the terminal rather than double clicking. You will see any errors better, and it's pretty important if you plan on using the CGT-caffe plotting tools.
