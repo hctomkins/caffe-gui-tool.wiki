@@ -4,15 +4,15 @@ If you just Installed CGT, right now you're probably looking at a cube. This pag
 
 In the bottom left and top right of all the little panels you see, you will see three diagonal lines. (See below) To merge one window with another, just click on those three diagonal lines, and drag onto the window you want to get rid of. Just keep doing this until you have one main window. I suggest you go in the pattern below. After you have one big main window, you may want to split this into two windows, if you plan on using blender to graph your networks loss. Just drag the diagonal lines inwards to split a window in two. You can click on the divider between two windows to move it.
 
-![lines](https://dl.dropboxusercontent.com/u/10860244/CGT/Selection_026.png)
+![lines](https://image.ibb.co/kr1iTa/Selection_026.png)
 
-![Order](https://dl.dropboxusercontent.com/u/10860244/CGT/Selection_027.png)
+![Order](https://image.ibb.co/g6TV8a/Selection_027.png)
 
 2. **Get to the correct Editor**
 
 Click the little cube icon in the bottom left, and change your main screen to the Node Editor. If you have two windows, change one to Node Editor, and the other to graph editor.
 
-![tls](https://dl.dropboxusercontent.com/u/10860244/CGT/Selection_020.png)
+![tls](https://image.ibb.co/ikKWEF/Selection_020.png)
 
 3. **Save Settings**
 
