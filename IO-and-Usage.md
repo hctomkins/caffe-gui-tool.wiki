@@ -2,8 +2,8 @@ Assuming you have read the getting started and installation, you have now had a 
 
  Collapse all the menus by clicking the little arrows next to them until you can see the caffe specific ones. The main set of controls are in the node editor, however graph related controls are in the graph editor panel.
 
-![A](https://dl.dropboxusercontent.com/u/10860244/CGT/Selection_030.png)
-![B](https://dl.dropboxusercontent.com/u/10860244/CGT/Selection_031.png)
+![A](https://image.ibb.co/j9MiTa/Selection_030.png)
+![B](https://image.ibb.co/mSTmgv/Selection_031.png)
 
 
 # Node editor
